@@ -1,0 +1,4 @@
+interface:
+  display_name: "模具设计解题训练"
+  short_description: "基于实际工程案例开展模具独立盲做、订正、知识积累及全新AI复测"
+  default_prompt: "使用模具设计解题训练 Skill 对指定案例进行训练、归档与独立复测。"
